@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    width: 100%;
+    height: 90px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #222;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.launcher-btn {
+    background: #FCAF17;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+.featured {
+    width: 80%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.category-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.category-buttons button {
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: none;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+}
+
+.games-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.games-grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.all-games-btn {
+    margin-top: 30px;
+    background: #FCAF17;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.news {
+    width: 80%;
+    margin: auto;
+    padding: 80px 0;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.news-main img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.news-main h2 {
+    margin-top: 20px;
+}
+
+.news-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.launcher-section {
+    width: 80%;
+    margin: auto;
+    margin-top: 80px;
+    padding: 40px;
+    background: linear-gradient(to right, #F6A912, #E9453D);
+    display: flex;
+    border-radius: 12px;
+}
+
+.launcher-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.launcher-right {
+    width: 50%;
+    border-radius: 12px;
+}
+
+.download-btn {
+    width: 150px;
+    padding: 12px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    background: #111;
+    padding: 50px 40px;
+    margin-top: 80px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-copy {
+    margin-top: 20px;
+    color: #777;
+    font-size: 14px;
+    text-align: center;
+}

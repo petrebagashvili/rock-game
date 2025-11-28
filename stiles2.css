@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.top-bar {
+    height: 60px;
+    background: #d79bb3;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.navbar {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #000;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-left: 40px;
+}
+
+.menu li {
+    cursor: pointer;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.yellow-btn {
+    background: #ffce00;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+input {
+    padding: 6px 10px;
+    border-radius: 3px;
+    border: none;
+    background: #222;
+    color: #fff;
+}
+
+.profile-icon {
+    font-size: 20px;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    left: 60px;
+}
+
+.hero-text h4 {
+    font-weight: normal;
+    color: #ccc;
+}
+
+.hero-text h1 {
+    margin-top: 5px;
+    font-size: 32px;
+}
+
+.black-btn {
+    background: #000;
+    border: 1px solid white;
+    padding: 10px 18px;
+    margin-top: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+/* Section */
+.section {
+    padding: 50px 40px;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+/* Grid of cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #111;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.date {
+    font-size: 12px;
+    color: #aaa;
+    padding: 10px;
+}
+
+.card h3 {
+    padding: 0 10px 15px;
+}
+
+/* Featured games grid */
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.game-box {
+    width: 100%;
+    border-radius: 4px;
+}
+
+/* Buttons */
+.gray-btn {
+    background: #222;
+    color: #bbb;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.center {
+    text-align: center;
+    margin-top: 25px;
+}
